@@ -74,7 +74,7 @@
     <mapstruct.version>1.6.3</mapstruct.version>
     <pnc-api.version>4.0.2</pnc-api.version>
 
-    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi9/openjdk-21-runtime:1.24-6@sha256:1b6aaa0c6a87d0edf75abdb4f57f52d49b3cd2a82bc23578323bec3c51aac1fe</quarkus.jib.base-jvm-image>
+    <quarkus.jib.base-jvm-image>registry.access.redhat.com/ubi9/openjdk-21-runtime:1.24-7@sha256:1e6b8178aa6df57671192605f027ded65810492c2a19fc125d8f2db67d67d414</quarkus.jib.base-jvm-image>
   </properties>
 
   <dependencyManagement>
